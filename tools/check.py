@@ -13,7 +13,7 @@ for f in list((root / "content" / "articles").glob("*.json")) + list((root / "co
     if json.loads(f.read_text(encoding="utf-8")).get("status") != "검토완료":
         errors.append(f"draft stored in repository: {f.relative_to(root)}")
 
-pages = sorted(site.rglob("*.html"))
+pages = sorted(p for p in site.rglob("*.html") if not (p.parent == site and (p.name.startswith("google") or p.name.startswith("naver")) and p.stat().st_size < 200))
 for p in pages:
     s = p.read_text(encoding="utf-8")
     rel = p.relative_to(site).as_posix()

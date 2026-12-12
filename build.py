@@ -41,6 +41,10 @@ def main():
     seo.not_found(data, out)
     if not data.preview:
         seo.sitemap(records, out)
+        # search-engine ownership files (Google/Naver HTML verification), published site only
+        static = ROOT / "content" / "static"
+        for f in (static.glob("*") if static.is_dir() else []):
+            if f.is_file(): shutil.copy2(f, out / f.name)
     else:
         (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")
