@@ -18,5 +18,5 @@ MY_FORE_NAMES = ("Jaenam", "Jae-Nam")
 # Search engine ownership verification codes (meta tag "content" values). Empty = not rendered.
 SITE_VERIFICATION = {
     "google-site-verification": "",   # Google Search Console
-    "naver-site-verification": "",    # Naver Search Advisor
+    "naver-site-verification": "2f6ed0c5eb490c1bc4607b59792008683b2a93bc",    # Naver Search Advisor
 }
