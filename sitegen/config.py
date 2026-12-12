@@ -14,3 +14,9 @@ DEPT_URL = {"ko": "https://gs.severance.healthcare/gs/department/department/orth
             "en": "https://gs.severance.healthcare/gs-en/department/department/orthopedic-surgery.do"}
 PUBMED_SEARCH = "https://pubmed.ncbi.nlm.nih.gov/?term=Lee+Jaenam%5BAuthor%5D+OR+Lee+Jae-Nam%5BAuthor%5D&sort=date"
 MY_FORE_NAMES = ("Jaenam", "Jae-Nam")
+
+# Search engine ownership verification codes (meta tag "content" values). Empty = not rendered.
+SITE_VERIFICATION = {
+    "google-site-verification": "",   # Google Search Console
+    "naver-site-verification": "",    # Naver Search Advisor
+}

@@ -63,6 +63,7 @@ def render(lang, path, title, description, body, data, jsonld=(), alternate=True
         alt = (f'<link rel="alternate" hreflang="ko" href="{abs_url("ko", path)}">\n'
                f'<link rel="alternate" hreflang="en" href="{abs_url("en", path)}">\n'
                f'<link rel="alternate" hreflang="x-default" href="{abs_url("ko", path)}">\n')
+    verify = "".join(f'<meta name="{k}" content="{E(v)}">\n' for k, v in config.SITE_VERIFICATION.items() if v) if path == "index.html" and lang == "ko" else ""
     lds = "".join('<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for o in jsonld)
     og_img = f'<meta property="og:image" content="{config.SITE_URL}/photos/{og_image}">\n' if og_image in data.photos else ""
     lang_switch = f'<a class="lang" href="{other_href}" hreflang="{other}" lang="{other}">{"English" if lang == "ko" else "한국어"}</a>' if alternate else ""
@@ -90,7 +91,7 @@ def render(lang, path, title, description, body, data, jsonld=(), alternate=True
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}assets/style.css">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
-{lds}</head>
+{verify}{lds}</head>
 <body>
 {preview}<a class="skip" href="#main">{T(lang, '본문 바로가기', 'Skip to content')}</a>
 <header class="top">
