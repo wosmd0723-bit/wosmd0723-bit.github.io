@@ -1,0 +1,1474 @@
+[
+ {
+  "identifiers": {
+   "pmid": "43000816",
+   "pmc": "PMC13745901",
+   "doi": "10.14245/ns.26521578.0789",
+   "pii": "ns.26521578.0789"
+  },
+  "title": "Reply to the Letter to the Editor Regarding \"Real-Time Location System Assessment of Early Postoperative Recovery After Lumbar Decompression According to Surgical Approach\".",
+  "doi": "10.14245/ns.26521578.0789",
+  "journal": {
+   "title": "Neurospine",
+   "iso_abbreviation": "Neurospine"
+  },
+  "authors": [
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Sujin",
+    "initials": "S",
+    "affiliations": [
+     "Division of Endocrinology, Department of Internal Medicine, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Dong Won",
+    "initials": "DW",
+    "affiliations": [
+     "Department of Biomedical Systems Informatics, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Yoon",
+    "fore_name": "Dukyong",
+    "initials": "D",
+    "affiliations": [
+     "Department of Biomedical Systems Informatics, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Kyoung Min",
+    "initials": "KM",
+    "affiliations": [
+     "Division of Endocrinology, Department of Internal Medicine, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, Seoul, Korea. bhlee96@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Oct"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "10",
+   "day": "31"
+  },
+  "keywords": null,
+  "mesh_terms": null,
+  "article_types": [
+   "Comment",
+   "Letter"
+  ],
+  "citation": {
+   "volume": "23",
+   "issue": "4",
+   "pages": "1028-1029"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "41923316",
+   "pmc": "PMC13046697",
+   "doi": "10.1177/21925682261435957"
+  },
+  "title": "C2-3 Interlaminar Bony Fusion Mitigates Long-Term Progression of Ossification of the Posterior Longitudinal Ligament Following Cervical Laminoplasty.",
+  "doi": "10.1177/21925682261435957",
+  "journal": {
+   "title": "Global spine journal",
+   "iso_abbreviation": "Global Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Hong",
+    "fore_name": "Junseok",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Shin",
+    "fore_name": "Jae Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si-Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Jin-Oh",
+    "initials": "JO",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong-Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak-Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Sep"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "04",
+   "day": "01"
+  },
+  "keywords": [
+   "OPLL progression",
+   "cervical laminoplasty",
+   "cervical myelopathy",
+   "cervical spine",
+   "interlaminar bony fusion",
+   "ossification of posterior longitudinal ligament",
+   "range of motion"
+  ],
+  "mesh_terms": null,
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "16",
+   "issue": "7",
+   "pages": "3411-3421"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "42983361",
+   "pmc": "PMC13733118",
+   "doi": "10.1186/s12891-026-10336-8",
+   "pii": "10.1186/s12891-026-10336-8"
+  },
+  "title": "Clinical outcomes associated with drug-soaked acellular dermal matrix after biportal endoscopic lumbar surgery: a retrospective comparative study.",
+  "doi": "10.1186/s12891-026-10336-8",
+  "journal": {
+   "title": "BMC musculoskeletal disorders",
+   "iso_abbreviation": "BMC Musculoskelet Disord"
+  },
+  "authors": [
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, 10 Gyeonggi-do, Seoul, Gyeonggi-do, 16988, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, 10 Gyeonggi-do, Seoul, Gyeonggi-do, 16988, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak-Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong-Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si-Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Shin",
+    "fore_name": "Jae-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Spine and Spinal Cord Institute, Gangnam Severance Hospital, Yonsei 13University College of Medicine, Seoul, 06273, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Spine and Spinal Cord Institute, Gangnam Severance Hospital, Yonsei 13University College of Medicine, Seoul, 06273, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byungho",
+    "initials": "B",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Spine and Spinal Cord Institute, Gangnam Severance Hospital, Yonsei 13University College of Medicine, Seoul, 06273, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jae-Nam",
+    "initials": "JN",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Spine and Spinal Cord Institute, Gangnam Severance Hospital, Yonsei 13University College of Medicine, Seoul, 06273, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Jin-Oh",
+    "initials": "JO",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, 10 Gyeonggi-do, Seoul, Gyeonggi-do, 16988, Republic of Korea. ncd1896@naver.com."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Aug",
+   "day": "07"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "08",
+   "day": "07"
+  },
+  "keywords": [
+   "Acellular dermal matrix",
+   "Biportal endoscopic spine surgery",
+   "Drug delivery systems",
+   "Enhanced recovery after surgery",
+   "Postoperative pain"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Female",
+   "Retrospective Studies",
+   "Acellular Dermis",
+   "Dexamethasone",
+   "Male",
+   "Endoscopy",
+   "Treatment Outcome",
+   "Middle Aged",
+   "Postoperative Pain",
+   "Lumbar Vertebrae",
+   "Decompression, Surgical",
+   "Fentanyl",
+   "Diskectomy",
+   "Adult",
+   "Pain Measurement",
+   "Analgesics, Opioid",
+   "Length of Stay"
+  ],
+  "article_types": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "citation": {
+   "volume": "27",
+   "issue": "1"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "41731131",
+   "doi": "10.1007/s00586-026-09768-6",
+   "pii": "10.1007/s00586-026-09768-6"
+  },
+  "title": "Preoperative sacroiliac joint degeneration can predict changes in pelvic incidence and functional outcomes following lumbar fusion.",
+  "doi": "10.1007/s00586-026-09768-6",
+  "journal": {
+   "title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+   "iso_abbreviation": "Eur Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Park",
+    "fore_name": "Tae Jeong",
+    "initials": "TJ",
+    "affiliations": [
+     "Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Jung",
+    "fore_name": "Woo Seok",
+    "initials": "WS",
+    "affiliations": [
+     "Ewha Womans University Seoul Hospital, Ewha Womans University School of Medicine, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Yonsei University, Seoul, Republic of Korea. kwonjjanng@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Aug"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "02",
+   "day": "24"
+  },
+  "keywords": [
+   "Lumbosacral fusion",
+   "Pelvic incidence",
+   "Postoperative changes",
+   "Preoperative degeneration",
+   "Sacroiliac joint",
+   "Spinal surgery"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Spinal Fusion",
+   "Female",
+   "Sacroiliac Joint",
+   "Middle Aged",
+   "Male",
+   "Lumbar Vertebrae",
+   "Retrospective Studies",
+   "Aged",
+   "Treatment Outcome",
+   "Pelvis"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "35",
+   "issue": "8",
+   "pages": "4591-4600"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "41722782",
+   "doi": "10.1016/j.spinee.2026.02.003",
+   "pii": "S1529-9430(26)00051-3"
+  },
+  "title": "Spontaneous atlantoaxial facet joint autofusion after posterior C1-2 fusion.",
+  "doi": "10.1016/j.spinee.2026.02.003",
+  "journal": {
+   "title": "The spine journal : official journal of the North American Spine Society",
+   "iso_abbreviation": "Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung-Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hee-Soo",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 211 Eonjuro, Gangnam-gu, Seoul 06273, South Korea. Electronic address: sks111@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Jul"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "02",
+   "day": "19"
+  },
+  "keywords": [
+   "Atlantoaxial instability",
+   "C1–2 fusion",
+   "Computed tomography",
+   "Facet joint osteoarthritis",
+   "Hidden fusion",
+   "Spontaneous facet autofusion"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Spinal Fusion",
+   "Atlanto-Axial Joint",
+   "Retrospective Studies",
+   "Zygapophyseal Joint",
+   "Middle Aged",
+   "Female",
+   "Joint Instability",
+   "Male",
+   "Aged",
+   "Tomography, X-Ray Computed",
+   "Adult",
+   "Cervical Vertebrae"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "26",
+   "issue": "7",
+   "pages": "1271-1278"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "41489832",
+   "doi": "10.1007/s00586-025-09669-0",
+   "pii": "10.1007/s00586-025-09669-0"
+  },
+  "title": "Partial hyoid bone resection to reduce superior laryngeal nerve traction injury in upper cervical ACDF: technical description and retrospective case series of C3-4.",
+  "doi": "10.1007/s00586-025-09669-0",
+  "journal": {
+   "title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+   "iso_abbreviation": "Eur Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Kim",
+    "fore_name": "Chan-Woo",
+    "initials": "CW",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Shin",
+    "fore_name": "Jae-Won",
+    "initials": "JW",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong-Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak-Sun",
+    "initials": "HS",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Shim",
+    "fore_name": "Nam Suk",
+    "initials": "NS",
+    "affiliations": [
+     "College of Medicine, Department of Otorhinolaryngology, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Hong",
+    "fore_name": "Hyun Jun",
+    "initials": "HJ",
+    "affiliations": [
+     "College of Medicine, Department of Otorhinolaryngology, Yonsei University, Seoul, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si-Young",
+    "initials": "SY",
+    "affiliations": [
+     "College of Medicine, Department of Orthopedic Surgery, Yonsei University, Seoul, Republic of Korea. drspine90@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Jul"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "01",
+   "day": "05"
+  },
+  "keywords": [
+   "Anterior cervical discectomy and fusion",
+   "Dysphagia",
+   "Partial hyoid resection",
+   "Retrospective case series",
+   "Superior laryngeal nerve injury",
+   "Upper cervical spine"
+  ],
+  "mesh_terms": null,
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "35",
+   "issue": "7",
+   "pages": "4412-4419"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "42097757",
+   "pmc": "PMC13152711",
+   "doi": "10.14245/ns.26520018.0009",
+   "pii": "ns.26520018.0009"
+  },
+  "title": "Real-Time Location System Assessment of Early Postoperative Recovery After Lumbar Decompression According to Surgical Approach.",
+  "doi": "10.14245/ns.26520018.0009",
+  "journal": {
+   "title": "Neurospine",
+   "iso_abbreviation": "Neurospine"
+  },
+  "authors": [
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Sujin",
+    "initials": "S",
+    "affiliations": [
+     "Division of Endocrinology, Department of Internal Medicine, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Dong Won",
+    "initials": "DW",
+    "affiliations": [
+     "Department of Biomedical Systems Informatics, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Yoon",
+    "fore_name": "Dukyong",
+    "initials": "D",
+    "affiliations": [
+     "Department of Biomedical Systems Informatics, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Kyoung Min",
+    "initials": "KM",
+    "affiliations": [
+     "Division of Endocrinology, Department of Internal Medicine, Yongin Severance Hospital, Yonsei University College of Medicine, Yongin, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Apr"
+  },
+  "electronic_publication_date": {
+   "year": "2026",
+   "month": "04",
+   "day": "30"
+  },
+  "keywords": [
+   "Biportal endoscopic spine surgery",
+   "Lumbar spinal stenosis",
+   "Minimally invasive spine surgery",
+   "Objective mobility assessment",
+   "Postoperative recovery",
+   "Real-time location system"
+  ],
+  "mesh_terms": null,
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "23",
+   "issue": "2",
+   "pages": "459-472"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "40982038",
+   "doi": "10.1007/s00586-025-09382-y",
+   "pii": "10.1007/s00586-025-09382-y"
+  },
+  "title": "Postoperative changes in location and size of retro-odontoid pseudotumor after upper cervical fusion without decompression.",
+  "doi": "10.1007/s00586-025-09382-y",
+  "journal": {
+   "title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+   "iso_abbreviation": "Eur Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Tae Jeong",
+    "initials": "TJ",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Hong Seon",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Radiology, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic surgery, Yonsei University College of Medicine, Seoul, Korea, Republic of. bhlee96@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Apr"
+  },
+  "electronic_publication_date": {
+   "year": "2025",
+   "month": "09",
+   "day": "22"
+  },
+  "keywords": [
+   "Atlantoaxial fusion",
+   "Cervical spine",
+   "Magnetic resonance imaging",
+   "Retro-odontoid pseudotumor",
+   "Spinal cord compression"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Spinal Fusion",
+   "Female",
+   "Male",
+   "Middle Aged",
+   "Retrospective Studies",
+   "Cervical Vertebrae",
+   "Adult",
+   "Aged",
+   "Decompression, Surgical",
+   "Magnetic Resonance Imaging",
+   "Odontoid Process",
+   "Postoperative Complications",
+   "Spinal Cord Compression",
+   "Treatment Outcome"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "35",
+   "issue": "4",
+   "pages": "1839-1847"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "40633590",
+   "doi": "10.1016/j.spinee.2025.07.003",
+   "pii": "S1529-9430(25)00333-X"
+  },
+  "title": "Defining optimal postvoid residual volume thresholds for predicting delayed postoperative urinary retention in spinal surgery.",
+  "doi": "10.1016/j.spinee.2025.07.003",
+  "journal": {
+   "title": "The spine journal : official journal of the North American Spine Society",
+   "iso_abbreviation": "Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Shin",
+    "fore_name": "Jae Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, College of Medicine, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Korea. Electronic address: kwonjjanng@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2026",
+   "month": "Jan"
+  },
+  "electronic_publication_date": {
+   "year": "2025",
+   "month": "07",
+   "day": "07"
+  },
+  "keywords": [
+   "Complication",
+   "ERAS",
+   "Personalized care protocol",
+   "Postoperative management",
+   "Postoperative urinary retention",
+   "Postvoid residual volume",
+   "Predictive accuracy",
+   "Spinal surgery",
+   "Ultrasound"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Urinary Retention",
+   "Female",
+   "Male",
+   "Middle Aged",
+   "Retrospective Studies",
+   "Postoperative Complications",
+   "Aged",
+   "Adult",
+   "Risk Factors",
+   "Urination"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "26",
+   "issue": "1",
+   "pages": "126-136"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "40451896",
+   "pmc": "PMC12127435",
+   "doi": "10.1038/s41598-025-04127-9",
+   "pii": "10.1038/s41598-025-04127-9"
+  },
+  "title": "Association between spinopelvic parameters and postoperative urinary retention in thoracolumbar spine surgery: a propensity-matched analysis.",
+  "doi": "10.1038/s41598-025-04127-9",
+  "journal": {
+   "title": "Scientific reports",
+   "iso_abbreviation": "Sci Rep"
+  },
+  "authors": [
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seoung Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Sub-Ri",
+    "initials": "SR",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Shin",
+    "fore_name": "Jae Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, 50 Yonsei-ro, Seodaemun-gu, Seoul, 03722, Republic of Korea. kwonjjanng@yuhs.ac."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2025",
+   "month": "Jun",
+   "day": "01"
+  },
+  "electronic_publication_date": {
+   "year": "2025",
+   "month": "06",
+   "day": "01"
+  },
+  "keywords": [
+   "Lower lumbar lordosis",
+   "Post-void residual volume",
+   "Risk factors",
+   "Spinopelvic alignment",
+   "Thoracolumbar spine surgery",
+   "Urinary retention"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Female",
+   "Male",
+   "Middle Aged",
+   "Urinary Retention",
+   "Lumbar Vertebrae",
+   "Postoperative Complications",
+   "Retrospective Studies",
+   "Aged",
+   "Propensity Score",
+   "Thoracic Vertebrae",
+   "Risk Factors",
+   "Pelvis",
+   "Lordosis"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "15",
+   "issue": "1",
+   "pages": "19200"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "40216602",
+   "doi": "10.1007/s00586-025-08762-8",
+   "pii": "10.1007/s00586-025-08762-8"
+  },
+  "title": "Bone resorption phenomenon following anterior-posterior combined cervical fusion surgery: is it a pathologic finding?",
+  "doi": "10.1007/s00586-025-08762-8",
+  "journal": {
+   "title": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+   "iso_abbreviation": "Eur Spine J"
+  },
+  "authors": [
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea.",
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, 211 Eonjuro Gangnamku, Seoul, 135-720, Korea."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Junhan",
+    "initials": "J",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea. spinesuk@gmail.com.",
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, 211 Eonjuro Gangnamku, Seoul, 135-720, Korea. spinesuk@gmail.com."
+    ]
+   },
+   {
+    "last_name": "Kwon",
+    "fore_name": "Ji-Won",
+    "initials": "JW",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea.",
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, 211 Eonjuro Gangnamku, Seoul, 135-720, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea.",
+     "Department of Orthopedic Surgery, Gangnam Severance Hospital, Yonsei University College of Medicine, 211 Eonjuro Gangnamku, Seoul, 135-720, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Namhoo",
+    "initials": "N",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Park",
+    "fore_name": "Si-Young",
+    "initials": "SY",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak-Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong-Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Department of Orthopedic Surgery, Yonsei University College of Medicine, Seoul, Korea."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2025",
+   "month": "Jun"
+  },
+  "electronic_publication_date": {
+   "year": "2025",
+   "month": "04",
+   "day": "12"
+  },
+  "keywords": [
+   "Bone loss",
+   "Bone resorption",
+   "Cervical spine fusion",
+   "Circumferential fusion",
+   "Vertebral body",
+   "Wolff’s law"
+  ],
+  "mesh_terms": [
+   "Humans",
+   "Spinal Fusion",
+   "Male",
+   "Female",
+   "Cervical Vertebrae",
+   "Middle Aged",
+   "Retrospective Studies",
+   "Bone Resorption",
+   "Lordosis",
+   "Adult",
+   "Aged",
+   "Postoperative Complications",
+   "Diskectomy"
+  ],
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "34",
+   "issue": "6",
+   "pages": "2283-2289"
+  }
+ },
+ {
+  "identifiers": {
+   "pmid": "34068531",
+   "pmc": "PMC8125967",
+   "doi": "10.3390/jcm10092034",
+   "pii": "jcm10092034"
+  },
+  "title": "Short Plate with Screw Angle over 20 Degrees Improves the Radiologic Outcome in ACDF: Clinical Study.",
+  "doi": "10.3390/jcm10092034",
+  "journal": {
+   "title": "Journal of clinical medicine",
+   "iso_abbreviation": "J Clin Med"
+  },
+  "authors": [
+   {
+    "last_name": "Jimenez",
+    "fore_name": "Kathryn-Anne",
+    "initials": "KA",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Jihyeon",
+    "initials": "J",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Jaenam",
+    "initials": "J",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Hwan-Mo",
+    "initials": "HM",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Moon",
+    "fore_name": "Seong-Hwan",
+    "initials": "SH",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Suk",
+    "fore_name": "Kyung-Soo",
+    "initials": "KS",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Kim",
+    "fore_name": "Hak-Sun",
+    "initials": "HS",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   },
+   {
+    "last_name": "Lee",
+    "fore_name": "Byung-Ho",
+    "initials": "BH",
+    "affiliations": [
+     "Orthopedic Department, College of Medicine, Yonsei University, Seoul 03722, Korea."
+    ]
+   }
+  ],
+  "publication_date": {
+   "year": "2021",
+   "month": "May",
+   "day": "10"
+  },
+  "electronic_publication_date": {
+   "year": "2021",
+   "month": "05",
+   "day": "10"
+  },
+  "keywords": [
+   "allospacer",
+   "anterior cervical discectomy",
+   "plate length",
+   "screw insertion angle",
+   "subsidence"
+  ],
+  "mesh_terms": null,
+  "article_types": [
+   "Journal Article"
+  ],
+  "citation": {
+   "volume": "10",
+   "issue": "9"
+  }
+ }
+]

@@ -1,0 +1,7 @@
+_site/
+_preview/
+__pycache__/
+*.pyc
+.dryforge/
+legacy_build_v1.py
+/style.css

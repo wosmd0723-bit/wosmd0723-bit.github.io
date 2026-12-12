@@ -1,0 +1,168 @@
+{
+ "ko": {
+  "tagline": "척추정형외과 · 강남세브란스병원",
+  "hero_intro": "안녕하세요, 강남세브란스병원 척추정형외과 이재남입니다. 목과 척추의 통증, 손발 저림으로 일상이 무거워진 분들의 이야기를 먼저 듣고, 가장 알맞은 치료를 함께 찾겠습니다.",
+  "home_links_title": "둘러보기",
+  "home_links": {
+   "about": "제가 걸어온 길과 진료에 대한 생각",
+   "expertise": "제가 주로 진료하고 연구하는 척추 질환",
+   "research": "PubMed에 실린 논문 전체 목록",
+   "education": "척추 질환을 이해하는 데 도움이 되는 글",
+   "activities": "수상, 학회 활동과 발표",
+   "notices": "진료 일정 변경과 학회·언론 소식",
+   "contact": "진료 예약 안내와 학술 문의"
+  },
+  "about_intro": [
+   "저는 연세대학교 의과대학을 졸업하고 세브란스병원에서 정형외과 수련을 마친 뒤, 강남세브란스병원에서 척추 전임의 과정을 거쳐 2025년부터 진료교수로 일하고 있습니다.",
+   "목뼈(경추)와 척추 질환을 주로 진료하며, 특히 경추 척수병증과 상부 경추(제1·2경추) 질환의 수술적 치료에 관심을 두고 연구하고 있습니다.",
+   "환자분의 고통을 함께하며 끝까지 책임지는 진료를 하겠다는 마음으로 진료실에 섭니다. 수술이 필요한지, 수술 말고 다른 길은 없는지 충분히 설명드리고 함께 결정하겠습니다."
+  ],
+  "photo_caption_or": "수술실에서 동료들과 함께",
+  "expertise_intro": "제가 진료하고 연구하는 분야입니다. 같은 병명이라도 환자분마다 상태가 다르기 때문에, 치료 방법은 진찰과 검사 결과를 바탕으로 함께 정합니다.",
+  "hospital_specialties_title": "병원에 등록된 전문 진료분야",
+  "contact_intro": "진료 예약과 진료 관련 문의는 병원 공식 창구를 이용해 주세요. 이 사이트에서는 개별 의료 상담을 하지 않습니다.",
+  "contact_academic": "공동 연구, 강연 요청 등 학술 목적의 연락은 아래 이메일로 보내 주세요. 증상이나 개인 의료 정보는 이메일로 보내지 말아 주세요.",
+  "footer_note": "이 웹사이트는 학술·교육 목적의 개인 사이트이며 병원의 공식 홈페이지가 아닙니다. 게시된 내용은 개별 진료를 대신하지 않습니다.",
+  "interests": {
+   "cervical-myelopathy": [
+    "경추 척수병증",
+    "목뼈 안의 척수가 눌려 손놀림이 둔해지거나 걸음이 불안해지는 병입니다. 증상이 서서히 와서 나이 탓으로 넘기기 쉬운데, 저는 이런 변화를 일찍 알아차리고 진행을 막는 데 가장 마음을 쓰고 있습니다.",
+    [
+     "41923316"
+    ]
+   ],
+   "upper-cervical": [
+    "상부 경추 수술",
+    "머리와 목이 만나는 제1·2경추 부위는 구조가 복잡하고 중요한 혈관과 신경이 가까이 지나갑니다. 이 부위의 수술 방법과 수술 후 변화를 연구해 왔습니다.",
+    [
+     "41722782",
+     "40982038",
+     "41489832"
+    ]
+   ],
+   "atlantoaxial": [
+    "환축추 불안정성",
+    "제1경추와 제2경추 사이가 비정상적으로 흔들리는 상태입니다. 후방 C1–2 유합술 뒤 관절이 스스로 굳는 현상에 관한 연구를 발표했고, 이 주제로 학회에서 상을 받기도 했습니다.",
+    [
+     "41722782",
+     "40982038"
+    ]
+   ],
+   "fusion": [
+    "경추 유합술과 불유합",
+    "유합술은 아픈 마디를 고정해 뼈가 하나로 붙도록 하는 수술입니다. 뼈가 잘 붙지 않는 불유합과 유합 후 뼈의 변화를 연구하며, 더 안정적인 결과를 얻는 방법을 고민하고 있습니다.",
+    [
+     "40216602",
+     "34068531"
+    ]
+   ],
+   "mis": [
+    "최소침습 척추 수술",
+    "작은 절개와 내시경으로 몸에 주는 부담을 줄이는 수술입니다. 수술 방법에 따라 회복이 어떻게 다른지 객관적으로 비교한 연구에 참여했습니다.",
+    [
+     "42097757",
+     "42983361"
+    ]
+   ],
+   "geriatric": [
+    "노인 척추 수술",
+    "어르신들은 골다공증이나 다른 지병이 있는 경우가 많아 수술 전후 관리가 특히 중요합니다. 척추 수술 뒤 소변을 보기 어려워지는 문제를 미리 예측하는 연구를 해 왔습니다.",
+    [
+     "40633590",
+     "40451896"
+    ]
+   ],
+   "biomechanics": [
+    "척추 생체역학",
+    "척추와 골반이 어떻게 균형을 이루고, 수술 뒤 뼈가 어떻게 다시 만들어지는지를 연구합니다. 이런 이해가 더 나은 수술 계획으로 이어진다고 믿습니다.",
+    [
+     "41731131",
+     "40216602"
+    ]
+   ]
+  }
+ },
+ "en": {
+  "tagline": "Spine Surgery · Gangnam Severance Hospital",
+  "hero_intro": "Hello, I am Jaenam Lee, a spine surgeon at Gangnam Severance Hospital in Seoul. When neck or back pain, or numbness in the hands and feet, weighs on your daily life, I start by listening, and then we find the right treatment together.",
+  "home_links_title": "Explore",
+  "home_links": {
+   "about": "My background and how I approach care",
+   "expertise": "The spine conditions I treat and study",
+   "research": "My full list of PubMed-indexed papers",
+   "education": "Articles to help you understand spine conditions",
+   "activities": "Awards, society roles and presentations",
+   "notices": "Clinic schedule changes and academic news",
+   "contact": "Appointments and academic enquiries"
+  },
+  "about_intro": [
+   "I graduated from Yonsei University College of Medicine and completed my orthopaedic training at Severance Hospital. After a spine fellowship at Gangnam Severance Hospital, I have served as a clinical professor since 2025.",
+   "I focus on disorders of the cervical spine and the rest of the spine, with a particular interest in the surgical treatment of cervical myelopathy and the upper cervical spine (C1–C2).",
+   "I come to clinic determined to share my patients' burden and to take responsibility for their care to the end. I will explain whether surgery is needed and what other options exist, and we will decide together."
+  ],
+  "photo_caption_or": "In the operating room with colleagues",
+  "expertise_intro": "These are the areas I treat and study. The same diagnosis can look very different from one person to another, so we decide on treatment together, based on your examination and test results.",
+  "hospital_specialties_title": "Clinical specialties registered with the hospital",
+  "contact_intro": "For appointments and clinical questions, please use the hospital's official channels. This site does not provide individual medical consultations.",
+  "contact_academic": "For research collaboration or lecture requests, please email me at the address below. Please do not send symptoms or personal medical information by email.",
+  "footer_note": "This is a personal academic and educational website, not an official hospital website. Its content does not replace individual medical advice.",
+  "interests": {
+   "cervical-myelopathy": [
+    "Cervical myelopathy",
+    "Compression of the spinal cord in the neck can make the hands clumsy and walking unsteady. Because it creeps in slowly, it is easy to blame on age. Catching these changes early and stopping them from progressing is what I care about most.",
+    [
+     "41923316"
+    ]
+   ],
+   "upper-cervical": [
+    "Upper cervical spine surgery",
+    "Where the head meets the neck, at C1 and C2, the anatomy is complex and vital vessels and nerves run close by. I have studied surgical approaches to this region and how it changes after surgery.",
+    [
+     "41722782",
+     "40982038",
+     "41489832"
+    ]
+   ],
+   "atlantoaxial": [
+    "Atlantoaxial instability",
+    "Abnormal movement between the first and second neck vertebrae. I have published on how these joints can fuse on their own after posterior C1–2 fusion, work that also received an academic award.",
+    [
+     "41722782",
+     "40982038"
+    ]
+   ],
+   "fusion": [
+    "Cervical fusion and pseudarthrosis",
+    "Fusion joins a painful segment so the bones heal into one. I study why some fusions fail to heal (pseudarthrosis) and how bone changes after fusion, looking for ways to achieve more reliable results.",
+    [
+     "40216602",
+     "34068531"
+    ]
+   ],
+   "mis": [
+    "Minimally invasive spine surgery",
+    "Small incisions and endoscopes can reduce the burden of surgery on the body. I have taken part in studies objectively comparing recovery after different surgical approaches.",
+    [
+     "42097757",
+     "42983361"
+    ]
+   ],
+   "geriatric": [
+    "Geriatric spine surgery",
+    "Older patients often live with osteoporosis or other conditions, which makes care before and after surgery especially important. My research includes predicting difficulty passing urine after spine surgery.",
+    [
+     "40633590",
+     "40451896"
+    ]
+   ],
+   "biomechanics": [
+    "Spinal biomechanics",
+    "I study how the spine and pelvis keep their balance and how bone remodels after surgery. I believe this understanding leads to better surgical planning.",
+    [
+     "41731131",
+     "40216602"
+    ]
+   ]
+  }
+ }
+}

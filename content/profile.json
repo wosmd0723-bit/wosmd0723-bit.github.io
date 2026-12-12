@@ -1,0 +1,98 @@
+{
+ "name": {
+  "ko": "이재남",
+  "en": "Jaenam Lee",
+  "source": "교수님 제공 (2026-12-12)"
+ },
+ "credential": {
+  "ko": "정형외과 전문의",
+  "en": "MD, Orthopaedic Surgeon",
+  "source": "교수님 제공 (CV: 대한정형외과학회 2024, Orthopaedic Surgeon)"
+ },
+ "position": {
+  "ko": "연세대학교 의과대학 정형외과 진료교수",
+  "en": "Clinical Professor, Department of Orthopaedic Surgery, Yonsei University College of Medicine",
+  "date": "2025-03",
+  "source": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199"
+ },
+ "hospital": {
+  "ko": "강남세브란스병원 척추정형외과",
+  "en": "Spine Surgery, Gangnam Severance Hospital",
+  "source": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199"
+ },
+ "address": {
+  "ko": "서울특별시 강남구 언주로 211 (06273)",
+  "en": "211 Eonju-ro, Gangnam-gu, Seoul 06273, Republic of Korea",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/41722782/"
+ },
+ "email": {
+  "ko": "wosmd0723@gmail.com",
+  "en": "wosmd0723@gmail.com",
+  "source": "교수님 제공 (2026-12-12)"
+ },
+ "orcid": {
+  "ko": "https://orcid.org/0009-0007-6808-0616",
+  "en": "https://orcid.org/0009-0007-6808-0616",
+  "source": "교수님 제공 (2026-12-12)"
+ },
+ "hospital_profile": {
+  "ko": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199",
+  "en": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199",
+  "source": "교수님 제공 (2026-12-12)"
+ },
+ "education": [
+  {
+   "ko": "연세대학교 의과대학 의학사",
+   "en": "MD, Yonsei University College of Medicine",
+   "date": "2016",
+   "source": "교수님 제공 (CV 2025-02-21)"
+  }
+ ],
+ "training": [
+  {
+   "ko": "세브란스병원 인턴",
+   "en": "Rotating Internship, Severance Hospital",
+   "date": "2019–2020",
+   "source": "교수님 제공 (CV 2025-02-21)"
+  },
+  {
+   "ko": "세브란스병원 정형외과 전공의",
+   "en": "Residency in Orthopaedic Surgery, Severance Hospital",
+   "date": "2020–2024",
+   "source": "교수님 제공 (CV 2025-02-21)"
+  },
+  {
+   "ko": "강남세브란스병원 척추 임상강사(전임의)",
+   "en": "Clinical Instructor and Spine Fellow, Gangnam Severance Hospital",
+   "date": "2024–2025",
+   "source": "교수님 제공 (2026-12-12)"
+  },
+  {
+   "ko": "연세대학교 의과대학 정형외과 진료교수",
+   "en": "Clinical Professor, Yonsei University College of Medicine",
+   "date": "2025–",
+   "source": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199"
+  }
+ ],
+ "hospital_specialties": {
+  "ko": [
+   "경추·흉추 척수병증",
+   "후종인대 골화증",
+   "척추관 협착증",
+   "디스크 질환",
+   "골다공증성 척추질환",
+   "척추골절",
+   "척추 종양 및 전이암"
+  ],
+  "en": [
+   "Cervical and thoracic myelopathy",
+   "Ossification of the posterior longitudinal ligament",
+   "Spinal stenosis",
+   "Disc disease",
+   "Osteoporotic spinal disorders",
+   "Spinal fractures",
+   "Spinal tumours and metastases"
+  ],
+  "source": "https://gs.severance.healthcare/gs/doctor/doctor-view.do?empNo=eXVoczIwMjBAKUApNMQSi0c7EuFeVaHIDRZLN8jmoudXJetAym5qwUEBLIk%3D&deptSeq=199"
+ }
+}
