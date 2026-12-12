@@ -1,0 +1,40 @@
+{
+ "slug": "atlantoaxial-instability",
+ "status": "검토완료",
+ "reviewed": "2026-12-12",
+ "title": {
+  "ko": "첫째·둘째 목뼈 사이가 흔들릴 때: 환축추 불안정성",
+  "en": "When the top two neck bones move too much: atlantoaxial instability"
+ },
+ "desc": {
+  "ko": "환축추 불안정성의 원인, 증상, 검사와 치료를 설명합니다.",
+  "en": "Causes, symptoms, tests and treatment of atlantoaxial instability."
+ },
+ "body": {
+  "ko": "<p>고개를 돌리는 움직임의 상당 부분은 머리 바로 아래, 첫째 목뼈(환추)와 둘째 목뼈(축추) 사이의 관절에서 일어납니다. 이 부위는 제가 특히 관심을 두고 연구하는 곳입니다.</p>\n<h2>어떤 상태인가요?</h2>\n<p>두 뼈를 붙잡아 주는 인대나 뼈 구조가 손상되면 관절이 비정상적으로 흔들리게 됩니다. 이를 환축추 불안정성이라고 합니다. 흔하지는 않지만 척수를 다치게 할 수 있어 정확한 진단이 중요합니다 <sup>[1]</sup>.</p>\n<h2>원인</h2>\n<ul><li>사고로 인한 골절이나 인대 손상</li><li>류마티스 관절염 같은 염증성 질환</li><li>타고난 뼈 모양의 이상</li><li>감염이나 종양</li></ul>\n<h2>증상</h2>\n<p>뒷목 통증, 고개를 돌릴 때의 불편감이 흔합니다. 척수가 눌리면 손발 저림, 힘 빠짐, 걸음 이상이 나타날 수 있습니다.</p>\n<h2>검사</h2>\n<p>고개를 숙이고 젖힌 자세에서 X선을 찍어 움직임을 보고, CT로 뼈 구조를, MRI로 척수와 인대를 확인합니다 <sup>[1]</sup>.</p>\n<h2>치료</h2>\n<p>원인과 불안정한 정도, 신경 증상에 따라 경과를 보거나 보조기를 쓸 수 있습니다. 불안정성이 크거나 신경 증상이 있으면 두 뼈를 고정하는 유합술을 고려합니다. 첫째 목뼈와 둘째 목뼈에 나사를 넣고 막대로 연결하는 후방 C1–2 고정술이 널리 쓰이는 방법 중 하나입니다 <sup>[2]</sup>.</p>\n<h2>제 연구</h2>\n<p>저는 후방 C1–2 유합술 뒤 관절이 스스로 굳는 현상 <sup>[3]</sup>과, 감압 없이 유합술만 했을 때 치돌기 뒤 가성종양의 위치와 크기가 어떻게 변하는지 <sup>[4]</sup>를 연구해 발표했습니다.</p>",
+  "en": "<p>Much of the movement when you turn your head happens just below the skull, at the joint between the first (atlas) and second (axis) neck vertebrae. This is a region I study with particular interest.</p>\n<h2>What is it?</h2>\n<p>When the ligaments or bony structures that hold these two bones together are damaged, the joint can move abnormally. This is atlantoaxial instability. It is uncommon, but it can injure the spinal cord, so an accurate diagnosis matters <sup>[1]</sup>.</p>\n<h2>Causes</h2>\n<ul><li>Fractures or ligament injury from accidents</li><li>Inflammatory disease such as rheumatoid arthritis</li><li>Bone shapes present from birth</li><li>Infection or tumours</li></ul>\n<h2>Symptoms</h2>\n<p>Pain at the back of the neck and discomfort when turning the head are common. If the spinal cord is compressed, numbness, weakness or difficulty walking can appear.</p>\n<h2>Tests</h2>\n<p>X-rays taken with the head bent forward and back show the movement, CT shows the bones, and MRI shows the spinal cord and ligaments <sup>[1]</sup>.</p>\n<h2>Treatment</h2>\n<p>Depending on the cause, the degree of instability and any nerve symptoms, observation or a brace may be enough. With marked instability or nerve symptoms, fusion of the two bones is considered. Posterior C1–2 fixation, with screws in the first and second vertebrae connected by rods, is one widely used technique <sup>[2]</sup>.</p>\n<h2>My research</h2>\n<p>I have published on how these joints can fuse on their own after posterior C1–2 fusion <sup>[3]</sup>, and on how a retro-odontoid pseudotumour changes in position and size after fusion without decompression <sup>[4]</sup>.</p>"
+ },
+ "references": [
+  {
+   "text": "Michel C, Dijanic C, Abdelmalek G, et al. Upper cervical spine instability systematic review: a bibliometric analysis of the 100 most influential publications. J Spine Surg. 2022;8(2):266-275.",
+   "doi": "10.21037/jss-21-132",
+   "pmid": "35875624"
+  },
+  {
+   "text": "Harms J, Melcher RP. Posterior C1-C2 fusion with polyaxial screw and rod fixation. Spine (Phila Pa 1976). 2001;26(22):2467-71.",
+   "doi": "10.1097/00007632-200111150-00014",
+   "pmid": "11707712"
+  },
+  {
+   "text": "Lee J, Lee BH, Kwon JW, et al. Spontaneous atlantoaxial facet joint autofusion after posterior C1-2 fusion. Spine J. 2026;26(7):1271-1278.",
+   "doi": "10.1016/j.spinee.2026.02.003",
+   "pmid": "41722782"
+  },
+  {
+   "text": "Lee J, Park TJ, Lee HS, et al. Postoperative changes in location and size of retro-odontoid pseudotumor after upper cervical fusion without decompression. Eur Spine J. 2026;35(4):1839-1847.",
+   "doi": "10.1007/s00586-025-09382-y",
+   "pmid": "40982038"
+  }
+ ],
+ "kind": "condition"
+}

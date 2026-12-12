@@ -1,0 +1,30 @@
+{
+ "slug": "cervical-pseudarthrosis",
+ "status": "검토완료",
+ "reviewed": "2026-12-12",
+ "title": {
+  "ko": "목 유합술 후 뼈가 붙지 않는다면: 경추 불유합",
+  "en": "When bone does not heal after neck fusion: cervical pseudarthrosis"
+ },
+ "desc": {
+  "ko": "경추 유합술 후 불유합의 위험 요인, 진단, 치료를 설명합니다.",
+  "en": "Risk factors, diagnosis and management of non-union after cervical fusion."
+ },
+ "body": {
+  "ko": "<p>유합술을 받은 분들께 가장 자주 받는 질문 중 하나가 \"뼈는 잘 붙고 있나요?\"입니다. 이 글에서는 뼈가 잘 붙지 않는 경우, 즉 불유합에 대해 설명드리겠습니다.</p>\n<h2>유합술과 불유합</h2>\n<p>경추 유합술은 아픈 마디를 고정해 뼈가 하나로 붙도록 하는 수술입니다. 시간이 충분히 지났는데도 뼈가 단단히 붙지 않은 상태를 불유합 또는 가관절증이라고 합니다 <sup>[1]</sup>.</p>\n<h2>위험 요인</h2>\n<p>흡연, 여러 마디를 함께 고정하는 수술, 약한 뼈, 일부 지병, 수술 방식 등이 위험 요인으로 알려져 있습니다 <sup>[1]</sup>. 이 가운데 담배는 환자분이 직접 바꿀 수 있는 가장 중요한 요인입니다. 수술을 앞두고 계시다면 꼭 금연을 권합니다.</p>\n<h2>증상과 진단</h2>\n<p>불유합이 있어도 아무 증상이 없을 수 있고, 목 통증이나 신경 증상이 다시 생길 수도 있습니다. 고개를 숙이고 젖힌 자세의 X선과 CT로 뼈가 이어졌는지, 고정물 주변이 움직이거나 헐거워졌는지를 확인합니다 <sup>[1]</sup>.</p>\n<h2>치료</h2>\n<p>증상이 없으면 경과를 지켜보기도 합니다. 통증이나 신경 증상이 계속되면 앞쪽이나 뒤쪽에서 다시 수술하는 방법을 검토합니다. 어떤 방법이 맞는지는 처음 받은 수술과 현재 상태에 따라 다릅니다 <sup>[1]</sup>.</p>\n<h2>제 연구</h2>\n<p>저는 목뼈를 앞뒤로 함께 고정한 뒤 보이는 뼈 흡수 현상이 문제가 되는 소견인지 분석한 연구를 발표했습니다 <sup>[2]</sup>.</p>",
+  "en": "<p>One of the questions I hear most often after fusion surgery is, \"Is the bone healing well?\" Here I explain what it means when it does not: non-union.</p>\n<h2>Fusion and non-union</h2>\n<p>Cervical fusion fixes a painful segment so that the bones heal into one. When solid bony union has not formed after enough time has passed, this is called non-union or pseudarthrosis <sup>[1]</sup>.</p>\n<h2>Risk factors</h2>\n<p>Known risk factors include smoking, fusing several levels at once, weak bone, certain medical conditions and surgical technique <sup>[1]</sup>. Of these, smoking is the most important one you can change yourself. If you are planning surgery, I strongly encourage you to stop smoking.</p>\n<h2>Symptoms and diagnosis</h2>\n<p>Non-union may cause no symptoms at all, or neck pain and nerve symptoms may return. X-rays with the head bent forward and back, and CT, show whether the bone has bridged and whether there is movement or loosening around the implants <sup>[1]</sup>.</p>\n<h2>Treatment</h2>\n<p>If there are no symptoms, we may simply watch. If pain or nerve symptoms persist, revision surgery from the front or back is considered. The right approach depends on the original operation and your current condition <sup>[1]</sup>.</p>\n<h2>My research</h2>\n<p>I have published an analysis of whether bone resorption seen after combined front-and-back cervical fusion is a worrying finding <sup>[2]</sup>.</p>"
+ },
+ "references": [
+  {
+   "text": "Leven D, Cho SK. Pseudarthrosis of the Cervical Spine: Risk Factors, Diagnosis and Management. Asian Spine J. 2016;10(4):776-86.",
+   "doi": "10.4184/asj.2016.10.4.776",
+   "pmid": "27559462"
+  },
+  {
+   "text": "Lee J, Kwon J, Suk KS, et al. Bone resorption phenomenon following anterior-posterior combined cervical fusion surgery: is it a pathologic finding? Eur Spine J. 2025;34(6):2283-2289.",
+   "doi": "10.1007/s00586-025-08762-8",
+   "pmid": "40216602"
+  }
+ ],
+ "kind": "condition"
+}
